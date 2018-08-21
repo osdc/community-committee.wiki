@@ -1,7 +1,8 @@
 # Information
 
-**Server** Freenode (chat.freenode.net)
-**Channel** #jiit-lug
+- **Server** Freenode
+- **URL** chat.freenode.net
+- **Channel** #jiit-lug
 
 # How to connect
 
