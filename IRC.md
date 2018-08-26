@@ -4,7 +4,7 @@ Internet Relay Chat (IRC) is an application layer protocol that facilitates comm
 
 # Why IRC?
 
-* It is considered as the primary communication channel for the communities of various open source like Mozilla,Ubuntu,GNU etc.
+* It is considered as the primary communication channel for the communities of various open source organisations like Mozilla,Ubuntu,GNU etc.
 * It is the most light-weight platform that can run on even low bandwidth.
 * It is the platform where the core developers of every organisation interact or to say, the real F/OSS community resides at IRC. :octocat:
 
